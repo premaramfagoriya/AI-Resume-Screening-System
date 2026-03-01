@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ai_resume.client/ai_resume.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Ai_Resume.Server/Ai_Resume.Server.csproj" />
+</Solution>

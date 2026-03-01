@@ -1,0 +1,6 @@
+@Ai_Resume.Server_HostAddress = http://localhost:5027
+
+GET {{Ai_Resume.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
